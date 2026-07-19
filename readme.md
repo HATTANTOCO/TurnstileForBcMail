@@ -102,5 +102,4 @@ TurnstileForBcMail/
 
 ## ライセンス
 
-本プラグインは **[MIT License](https://opensource.org)** のもとで公開されています。個人・商用問わず、自由に変形・再配布していただいて構いません。
-
+本プラグインは **[MIT License](https://opensource.org/license/mit)** のもとで公開されています。個人・商用問わず、自由に変形・再配布していただいて構いません。
